@@ -1,0 +1,7 @@
+{
+  "name": "TallerU2_SantiagoPoveda",
+  "integrations": {
+    "capacitor": {}
+  },
+  "type": "angular-standalone"
+}
